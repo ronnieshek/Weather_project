@@ -5,7 +5,7 @@ from datetime import datetime
 
 # Configuration
 API_KEY = "YOUR_API_KEY_HERE"  # Replace with your actual API key
-CITY = "London"
+CITY = input("Enter the city name: ")
 URL = f"https://weather.visualcrossing.com/VisualCrossingWebServices/rest/services/timeline/{CITY}?unitGroup=metric&key={API_KEY}&contentType=json"
 FILENAME = "weather_data.csv"
 
@@ -44,6 +44,11 @@ def save_to_csv(data):
             writer.writeheader()
 
         writer.writerow(weather_info)
+
+    print(f"--- Weather in {weather_info['city']} ---")
+    print(f"Temperature: {weather_info['temp_c']}°C")
+    print(f"Humidity: {weather_info['humidity']}%")
+    print(f"Conditions: {weather_info['condition']}")
     print(f"Data saved to {FILENAME}")
 
 

@@ -1,3 +1,7 @@
 timestamp,city,temp_c,condition,humidity
 03:09:00,London,10.2,Clear,85.6
 03:18:00,London,10.2,Clear,85.8
+16:30:00,paris,17.6,Overcast,55.4
+16:49:00,rome,27.5,Partially cloudy,54.5
+16:45:00,warsaw,16.9,Partially cloudy,56.6
+22:49:42,hong kong,26.1,Partially cloudy,81.5
