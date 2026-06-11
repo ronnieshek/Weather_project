@@ -5,3 +5,6 @@ timestamp,city,temp_c,condition,humidity
 16:49:00,rome,27.5,Partially cloudy,54.5
 16:45:00,warsaw,16.9,Partially cloudy,56.6
 22:49:42,hong kong,26.1,Partially cloudy,81.5
+17:09:00,london,14.7,Overcast,84.3
+19:01:00,sofia,23.0,Partially cloudy,64.7
+01:18:00,tokyo,19.2,Partially cloudy,88.3

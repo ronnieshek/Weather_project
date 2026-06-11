@@ -1,10 +1,21 @@
-import requests
-import csv
+from dotenv import load_dotenv
+from pathlib import Path
 import os
-from datetime import datetime
+import csv
+import requests
 
-# Configuration
-API_KEY = "YOUR_API_KEY_HERE"  # Replace with your actual API key
+# 1. Load the variables from the .env file
+env_path = Path('.') / '.env'
+load_dotenv(dotenv_path=env_path)
+
+# 2. Get the API key from the environment variables
+API_KEY = os.getenv("API_KEY")
+print(f"Debug: The API key found is: {API_KEY}")
+
+if not API_KEY:
+    print("CRITICAL ERROR: API_KEY is None! Check your .env file.")
+    exit()  # Stop the script if the key is missing
+
 CITY = input("Enter the city name: ")
 URL = f"https://weather.visualcrossing.com/VisualCrossingWebServices/rest/services/timeline/{CITY}?unitGroup=metric&key={API_KEY}&contentType=json"
 FILENAME = "weather_data.csv"

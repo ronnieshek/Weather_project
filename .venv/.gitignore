@@ -1,0 +1,11 @@
+# Ignore the virtual environment
+.venv/
+
+# Ignore environment variables (where your secret key lives)
+.env
+
+# Ignore the data file (so you don't keep uploading local results)
+weather_data.csv
+
+# Ignore internal Python cache files
+__pycache__/
